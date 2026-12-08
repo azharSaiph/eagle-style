@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop – Eagle Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <nav class="navbar navbar-expand-lg so-navbar sticky-top py-3">
+    <div class="container">
+      <a class="so-brand navbar-brand" href="index.html">Eagle Style</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <input class="form-control form-control-sm so-search" type="search" placeholder="Search" aria-label="Search">
+          <a href="#" class="text-dark" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-4">
+    <!-- Page banner -->
+    <section class="so-page-banner mb-4" style="background-image: url('assets/images/shop-banner.jpg');">
+      <div class="so-banner-text">
+        <h1 class="display-5 mb-2">Our Shop</h1>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Shop</li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <div class="row g-4">
+      <!-- Filters -->
+      <aside class="col-lg-3">
+        <div class="so-filter">
+          <h5 class="mb-0">Filter By</h5>
+
+          <h6>Category</h6>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="cWomen"><label
+              class="form-check-label" for="cWomen">Women</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="cMen"><label
+              class="form-check-label" for="cMen">Men</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="cKids"><label
+              class="form-check-label" for="cKids">Kids</label></div>
+          <div class="form-check"><input class="form-check-input" type="checkbox" id="cAcc"><label
+              class="form-check-label" for="cAcc">Accessories</label></div>
+
+          <h6>Price Range</h6>
+          <div class="form-check"><input class="form-check-input" type="radio" name="price" id="p1"><label
+              class="form-check-label" for="p1">₹0 – ₹999</label></div>
+          <div class="form-check"><input class="form-check-input" type="radio" name="price" id="p2"><label
+              class="form-check-label" for="p2">₹1,000 – ₹2,000</label></div>
+          <div class="form-check"><input class="form-check-input" type="radio" name="price" id="p3"><label
+              class="form-check-label" for="p3">₹2,001+</label></div>
+
+          <h6>Size</h6>
+          <div class="d-flex flex-wrap gap-2">
+            <input type="checkbox" class="btn-check" id="sS" autocomplete="off"><label
+              class="btn btn-outline-dark btn-sm" for="sS">S</label>
+            <input type="checkbox" class="btn-check" id="sM" autocomplete="off"><label
+              class="btn btn-outline-dark btn-sm" for="sM">M</label>
+            <input type="checkbox" class="btn-check" id="sL" autocomplete="off"><label
+              class="btn btn-outline-dark btn-sm" for="sL">L</label>
+            <input type="checkbox" class="btn-check" id="sXL" autocomplete="off"><label
+              class="btn btn-outline-dark btn-sm" for="sXL">XL</label>
+            <input type="checkbox" class="btn-check" id="sXXL" autocomplete="off"><label
+              class="btn btn-outline-dark btn-sm" for="sXXL">XXL</label>
+          </div>
+
+          <h6>Color</h6>
+          <div class="d-flex gap-2">
+            <span class="so-swatch" style="background:#6B1F2A" title="Maroon"></span>
+            <span class="so-swatch" style="background:#C0392B" title="Red"></span>
+            <span class="so-swatch" style="background:#111111" title="Black"></span>
+            <span class="so-swatch" style="background:#7A8C6A" title="Olive"></span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Products -->
+      <section class="col-lg-9">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+          <p class="small text-muted mb-0">Showing 1–9 of 48 products</p>
+          <div class="d-flex align-items-center gap-2 small">
+            <label for="sort">Sort by:</label>
+            <select id="sort" class="form-select form-select-sm" style="width:auto;">
+              <option selected>Popular</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Newest</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row row-cols-2 row-cols-md-3 g-3 g-md-4">
+          <div class="col">
+            <div class="so-product-card">
+              <a href="product-details.html"><img src="assets/images/floral-dress.jpg" alt="Floral Printed Dress"></a>
+              <div class="card-body">
+                <p class="so-product-name mb-1">Floral Printed Dress</p>
+                <div class="mb-2"><span class="so-price">₹1,499</span> <span class="so-price-old">₹1,999</span></div>
+                <button class="btn btn-so btn-sm w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="so-product-card">
+              <a href="product-details.html"><img src="assets/images/solid-shirt-men.jpg" alt="Solid Shirt for Men"></a>
+              <div class="card-body">
+                <p class="so-product-name mb-1">Solid Shirt for Men</p>
+                <div class="mb-2"><span class="so-price">₹999</span> <span class="so-price-old">₹1,299</span></div>
+                <button class="btn btn-so btn-sm w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="so-product-card">
+              <a href="product-details.html"><img src="assets/images/girls-frock.jpg" alt="Girls Frock Dress"></a>
+              <div class="card-body">
+                <p class="so-product-name mb-1">Girls Frock Dress</p>
+                <div class="mb-2"><span class="so-price">₹1,299</span> <span class="so-price-old">₹1,899</span></div>
+                <button class="btn btn-so btn-sm w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="so-product-card">
+              <a href="product-details.html"><img src="assets/images/casual-tshirt.jpg" alt="Casual Men's T-Shirt"></a>
+              <div class="card-body">
+                <p class="so-product-name mb-1">Casual Men's T-Shirt</p>
+                <div class="mb-2"><span class="so-price">₹799</span> <span class="so-price-old">₹999</span></div>
+                <button class="btn btn-so btn-sm w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="so-product-card">
+              <a href="product-details.html"><img src="assets/images/womens-top.jpg" alt="Women's Top"></a>
+              <div class="card-body">
+                <p class="so-product-name mb-1">Women's Top</p>
+                <div class="mb-2"><span class="so-price">₹899</span> <span class="so-price-old">₹1,199</span></div>
+                <button class="btn btn-so btn-sm w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="so-product-card">
+              <a href="product-details.html"><img src="assets/images/kids-tshirt.jpg" alt="Kids T-Shirt"></a>
+              <div class="card-body">
+                <p class="so-product-name mb-1">Kids T-Shirt</p>
+                <div class="mb-2"><span class="so-price">₹599</span> <span class="so-price-old">₹799</span></div>
+                <button class="btn btn-so btn-sm w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="so-product-card">
+              <a href="product-details.html"><img src="assets/images/stylish-kurti.jpg" alt="Stylish Kurti"></a>
+              <div class="card-body">
+                <p class="so-product-name mb-1">Stylish Kurti</p>
+                <div class="mb-2"><span class="so-price">₹1,199</span> <span class="so-price-old">₹1,599</span></div>
+                <button class="btn btn-so btn-sm w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="so-product-card">
+              <a href="product-details.html"><img src="assets/images/denim-jacket.jpg" alt="Denim Jacket"></a>
+              <div class="card-body">
+                <p class="so-product-name mb-1">Denim Jacket</p>
+                <div class="mb-2"><span class="so-price">₹1,799</span> <span class="so-price-old">₹2,299</span></div>
+                <button class="btn btn-so btn-sm w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="so-product-card">
+              <a href="product-details.html"><img src="assets/images/summer-dress.jpg" alt="Summer Dress"></a>
+              <div class="card-body">
+                <p class="so-product-name mb-1">Summer Dress</p>
+                <div class="mb-2"><span class="so-price">₹1,299</span> <span class="so-price-old">₹1,899</span></div>
+                <button class="btn btn-so btn-sm w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pagination -->
+        <nav class="mt-4" aria-label="Product pages">
+          <ul class="pagination justify-content-center">
+            <li class="page-item disabled"><a class="page-link" href="#">&laquo;</a></li>
+            <li class="page-item active"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">&raquo;</a></li>
+          </ul>
+        </nav>
+      </section>
+    </div>
+
+    <!-- Newsletter -->
+    <section class="mt-5">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 p-4 rounded-4"
+        style="background: var(--so-cream);">
+        <div>
+          <h5 class="mb-0">Stay in Trend</h5><small class="text-muted">Get exclusive offers and latest updates.</small>
+        </div>
+        <form class="so-newsletter d-flex w-100" style="max-width: 420px;" onsubmit="return false;">
+          <input type="email" class="form-control" placeholder="Your email address" aria-label="Email address">
+          <button class="btn btn-so ms-2" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="so-footer pt-5 mt-5">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-4">
+          <a class="so-brand navbar-brand p-0 mb-2 d-inline-block" href="index.html">Eagle Style</a>
+          <p class="small mb-0">Fashion Beyond Trends</p>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled small">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="#">About</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-2">
+          <h6>Customer Care</h6>
+          <ul class="list-unstyled small">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6>Follow Us</h6>
+          <p class="small mb-0"><i class="fa-brands fa-instagram me-2"></i><i class="fa-brands fa-facebook me-2"></i><i
+              class="fa-brands fa-x-twitter"></i></p>
+        </div>
+      </div>
+      <div class="so-footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2 py-3 mt-4">
+        <span>© 2026 Eagle Style. All rights reserved.</span>
+        <span><a href="#">Privacy Policy</a> &nbsp;|&nbsp; <a href="#">Terms &amp; Conditions</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/animations.js"></script>
+</body>
+
+</html>
